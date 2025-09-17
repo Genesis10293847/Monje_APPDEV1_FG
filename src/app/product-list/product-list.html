@@ -1,0 +1,30 @@
+
+<table class="table">
+  <thead>
+    <tr>
+      <th scope="col" class="text-bg-danger text-white">Name</th>
+      <th scope="col" class="text-bg-danger text-white">Price</th>
+      <th scope="col" class="text-bg-danger text-white">Stock</th>
+      <th scope="col" class="text-bg-danger text-white"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor = "let product of product; let i = index;">
+
+      <th scope="row" >{{product.name}}</th>
+      <td>{{product.price}}</td>
+      <td>{{product.stock}}</td>
+      <td><div class="buttonfunny nav-link text-bg-info h5 text-white">add to Cart</div></td>
+    </tr>
+  </tbody>
+  <br>
+    <thead>
+      <th scope="col" class="text-bg-warning text-white">Cart</th>
+    </thead>
+    <tbody>
+      <tr>Your cart is:</tr>
+      <tr>Total item:</tr>
+      <br>
+      <tr>Total price:</tr>
+    </tbody>
+</table>
